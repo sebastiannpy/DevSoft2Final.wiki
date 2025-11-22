@@ -29,7 +29,6 @@
   - `/clients`
   - `/products`
   - `/sales`
-- Las respuestas deben ser **comprensibles y homogéneas** para facilitar el uso con Postman u otros clientes.
 
 
 ## Escalabilidad
