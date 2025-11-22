@@ -3,6 +3,8 @@
 El sistema se despliega utilizando una arquitectura basada en **microservicios**, cada uno ejecutado dentro de un contenedor Docker.
 Los servicios se comunican entre sí mediante HTTP y cada uno administra su propia base de datos MySQL.
 
+---
+
 ## Componentes
 
 ### 1. Microservicios (Backend)
@@ -35,6 +37,7 @@ Cada microservicio utiliza su propia instancia de:
 * Acceso mediante el módulo `mysql2` en Node.js
 * Bases de datos aisladas por servicio para respetar el principio de separación de dominio
 
+---
 
 ### 3. Herramientas de Interacción
 
@@ -48,3 +51,4 @@ La interacción con el sistema se realiza mediante:
 
 Estas herramientas permiten enviar solicitudes `GET`, `POST`, `PUT` y `DELETE` directamente a la API de cada microservicio.
 
+---
