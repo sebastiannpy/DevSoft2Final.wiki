@@ -11,6 +11,7 @@ La Vista Funcional describe los principales casos de uso del sistema ERP basado 
 * Registrar nuevo cliente
 * Consultar lista de clientes
 
+---
 
 ### 2. Gestionar Productos
 
@@ -18,6 +19,7 @@ La Vista Funcional describe los principales casos de uso del sistema ERP basado 
 * Consultar inventario
 * Actualizar stock después de una venta
 
+---
 
 ### 3. Registrar Venta
 
@@ -28,6 +30,7 @@ La Vista Funcional describe los principales casos de uso del sistema ERP basado 
 * Registrar la venta
 * Disminuir stock automáticamente
 
+---
 
 ## Diagrama de Casos de Uso
 
