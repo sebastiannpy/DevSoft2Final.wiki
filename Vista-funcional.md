@@ -33,30 +33,5 @@ La Vista Funcional describe los principales casos de uso del sistema ERP basado 
 ---
 
 ## Diagrama de Casos de Uso
-                 +---------------------+
-                 |     Usuario Final   |
-                 +---------+-----------+
-                           |
-          +----------------+----------------+
-          |                                 |
-   (Registrar Cliente)          (Consultar Lista de Clientes)
 
-
-            +-----------------------------+
-            | Administrador de Productos  |
-            +--------------+--------------+
-                           |
-       +-------------------+------------------------------+
-       |                   |                              |
-(Registrar Producto) (Consultar Inventario)   (Actualizar Stock)
-
-
-                  +-------------+
-                  |  Vendedor   |
-                  +------+------+
-                         |
-   +---------------------+--------------------------------------------+
-   |         |           |              |               |              |
-(Seleccionar Cliente) (Seleccionar Producto) (Ingresar Cantidad)
-(Calcular Subtotal y Total) (Registrar Venta)
-(Disminuir Stock Automáticamente)
+/mnt/data/UseCaseDiagram.drawio
