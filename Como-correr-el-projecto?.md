@@ -1,10 +1,9 @@
-# Guía para ejecutar el proyecto
-## Requisitos mínimos
+¿Cómo correr el proyecto?
+
+Requisitos:
+
 * Docker
 * Docker Compose
-
-
-¿Cómo correr el proyecto?
 
 Instrucciones:
 
