@@ -3,6 +3,7 @@
 Este sistema está construido con una arquitectura de **microservicios** que gestionan Clientes, Productos e Inventarios, además de registrar Ventas.
 Cada servicio opera de forma independiente (`client-service`, `product-service`, `sale-service`) y se comunica mediante solicitudes HTTP internas definidas en el archivo `docker-compose.yml`.
 
+---
 
 ## Actores Externos
 
@@ -14,7 +15,7 @@ Persona que interactúa con el sistema mediante herramientas como Postman, Thund
 
 Usuario encargado de registrar ventas realizando solicitudes a la API del microservicio de ventas.
 
-
+---
 
 ## Interacciones Principales
 
@@ -29,4 +30,6 @@ Usuario encargado de registrar ventas realizando solicitudes a la API del micros
   * El servicio de ventas consulta datos del servicio de clientes.
   * El servicio de ventas valida la disponibilidad de productos llamando al servicio de productos.
 
-* Cada mic
+* Cada microservicio administra su propia base de datos **MySQL**, aislada y gestionada mediante contenedores Docker.
+
+---
